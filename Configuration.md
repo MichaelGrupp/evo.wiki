@@ -1,5 +1,3 @@
-# Configuration
-
 `evo_config` is a small tool that can be used to change the global settings or to generate custom configuration files.
 
 ## Global settings

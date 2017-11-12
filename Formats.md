@@ -1,5 +1,3 @@
-# File Formats
-
 ## Trajectories
 
 Executables that load trajectories support different formats. There, you can specify the format you want to use with the mode switch (2nd argument) - e.g. `evo_traj tum ...` or `evo_traj kitti ...`. Below are some infos about the different file formats.
