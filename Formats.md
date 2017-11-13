@@ -34,7 +34,7 @@ More infos: http://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertiald
 ### `kitti` - KITTI dataset pose format
 This is actually not a real trajectory format because it has no timestamps - it only contains the poses in a text file. This means that you have to be careful when you want to compare two files in this format with a metric because the number of poses must be exactly the same.
 
-Every row of the file contains the first 3 rows of a 4x4 homogeneous pose matrix (SE(3) matrix) flattened into one line. For example, this pose matrix:
+Every row of the file contains the first 3 rows of a 4x4 homogeneous pose matrix (SE(3) matrix) flattened into one line, with each value separated by a space. For example, this pose matrix:
 ```
 a b c d
 e f g h
@@ -52,7 +52,7 @@ More infos: http://www.cvlibs.net/datasets/kitti/eval_odometry.php
 
 ### `tum` - TUM RGB-D dataset trajectory format
 
-Every row has 8 entries containing timestamp (in seconds), position and orientation (as quaternion):
+Every row has 8 entries containing timestamp (in seconds), position and orientation (as quaternion) with each value separated by a space:
 ```
 timestamp x y z q_x q_y q_z q_w
 ```
