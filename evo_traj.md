@@ -69,4 +69,33 @@ stats
         v_min (m/s)     0.000435
 ```
 
-***Tip:***: *On UNIX-like systems, pipe the output to `less` to get a more comfortable view. If you don't want any output except warnings and errors, use `--silent`.*
+***Tip:*** On UNIX-like systems, pipe the output to `less` to get a more comfortable view. If you don't want any output except warnings and errors, use `--silent`.
+
+## Plotting
+
+Append `-p` or `--plot` to your command to plot the trajectories. You can specify the view with `--plot_mode` - e.g. `--plot_mode xz` for a 2D view at the x and z axes or `--plot_mode xyz` for a 3D view. In any case, there's also a second tab in the plot window with the x, y and z values plotted individually.
+
+## Exporting
+
+See [here](https://github.com/MichaelGrupp/evo/wiki/Formats#saving--exporting-to-other-formats).
+
+## Alignment and transformation
+
+If you give a reference trajectory with `--ref`, you can align the other trajectories to the reference with Umeyama's method:
+* `--align` or `-a` = SE(3) Umeyama alignment (rotation, translation)
+* `--align --correct_scale` or `-as` = Sim(3) Umeyama alignment (rotation, translation, scale)
+* `--correct_scale` or `-s` = scale alignment
+
+You can also transform the poses of the trajectories with a custom 3D transformation. For this, you need a `.json` file with the translation vector and the rotation quaternion in this format:
+```json
+{
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0,
+  "qx": 0.0,
+  "qy": 0.0,
+  "qz": 0.0,
+  "qw": 1.0
+}
+```
+To apply such a transformation from the global frame, use `--transform_left <json file>`. To transform each pose from its own local frame, use `--transform_right <json file>` (this changes the shape of the trajectory!).
