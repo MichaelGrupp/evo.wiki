@@ -1,5 +1,3 @@
-# Metrics (Command Line Apps)
-
 These built-in command line apps let you evaluate estimated trajectories against a reference (ground truth):
 
 * `evo_ape`

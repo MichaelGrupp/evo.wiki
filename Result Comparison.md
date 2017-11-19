@@ -1,5 +1,3 @@
-# Result Comparison
-
 The metric apps are designed to compare one trajectory to a reference. While this simplifies the usage, the comparison of different results is usually also interesting.
 
 With evo, the result comparison is a separate step. This has the advantage that you can compare the results of a SLAM algorithm X to another algorithm Y without having to run the metrics all over again.
