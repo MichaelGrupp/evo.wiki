@@ -2,7 +2,7 @@
 
 ## Global settings
 
-You can show, view or reset the global settings of evo that are stored in the package's `settings.json` file.
+You can show, change or reset the global settings of evo that are stored in the package's `settings.json` file.
 
 ---
 
@@ -21,14 +21,14 @@ Use this to set single or multiple parameters. Unless -c / --config is specified
 If your configuration looks like this:
 
 ```json
-    {
-        "logfile_enabled": false,
-        "plot_export_format": "pdf",
-        "plot_figsize": [
-          8,
-          8
-        ]
-    }
+{
+    "logfile_enabled": false,
+    "plot_export_format": "pdf",
+    "plot_figsize": [
+        8,
+        8
+    ]
+}
 ```
 running:
 ```
@@ -36,14 +36,14 @@ evo_config set plot_export_format png logfile_enabled false plot_figsize 10 9
 ```
 will set it to:
 ```json
-    {
-        "logfile_enabled": true,
-        "plot_export_format": "png",
-        "plot_figsize": [
-          10,
-          9
-        ]
-    }
+{
+    "logfile_enabled": true,
+    "plot_export_format": "png",
+    "plot_figsize": [
+        10,
+        9
+    ]
+}
 ```
 
 Boolean parameters can also be toggled by leaving "true" or "false" out.
@@ -67,11 +67,11 @@ Let's say you run this command for the relative pose error:
 evo_rpe tum groundtruth.txt estimate.txt --pose_relation angle_deg --delta 1 --delta_unit m --verbose --plot
 ```
 
-`evo_config generate` can quickly generate a `.json` file out of the parameters to a file specified by `--out`:
+`evo_config generate` can convert arbitrary command line parameters to a `.json` file specified by `--out`:
 ```
 evo_config generate --pose_relation angle_deg --delta 1 --delta_unit m --verbose --plot --out rpe_config.json
 ```
-outputs a file `rpe_config.json` with the following content:
+This outputs a file `rpe_config.json` with the following content:
 ```json
 {
     "delta": 1.0,

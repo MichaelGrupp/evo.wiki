@@ -26,7 +26,7 @@ A reference trajectory can be marked with `--ref`:
 ```
 evo_traj bag ROS_example.bag ORB-SLAM S-PTAM --ref groundtruth
 ```
-You *have* to do this if you want to use the alignment features (`-a / --align`, `-s / --correct_scale` or `--n_to_align`).
+You *have* to give the `--ref` argument if you want to use the alignment features with `evo_traj` (`-a / --align`, `-s / --correct_scale` or `--n_to_align`).
 
 ## Check trajectory data
 
