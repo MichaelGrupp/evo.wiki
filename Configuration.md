@@ -32,7 +32,7 @@ If your configuration looks like this:
 ```
 running:
 ```
-evo_config set plot_export_format png logfile_enabled false plot_figsize 10 9
+evo_config set plot_export_format png logfile_enabled true plot_figsize 10 9
 ```
 will set it to:
 ```json
