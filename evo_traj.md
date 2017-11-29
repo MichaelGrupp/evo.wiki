@@ -30,7 +30,13 @@ You *have* to give the `--ref` argument if you want to use the alignment feature
 
 ## Check trajectory data
 
-By default, `evo_traj` prints out a few infos about the trajectories that you feed into it in this format:
+By default, `evo_traj` prints out only a few important infos about the trajectories that you feed into it in this format:
+```
+name:	groundtruth
+infos:	12765 poses, 304.207m path length, 889.019s duration
+```
+
+In verbose mode (`-v`/`--verbose`) the output changes to this format:
 ```
 name:   groundtruth
 infos
@@ -43,7 +49,7 @@ infos
         t_start (s)     1502792570.28
 ```
 
-You can get more detailed output with the `--full_check` flag. This performs some math and logic checks - e.g. if the quaternions have unit norm or if the timestamps are ascending. Some speed values are shown as well (except for `kitti` where we don't have timestamps).
+You can get the most detailed output with the `--full_check` flag. This performs some math and logic checks - e.g. if the quaternions have unit norm or if the timestamps are ascending. Some speed values are shown as well (except for `kitti` where we don't have timestamps).
 ```
 name:   groundtruth
 infos
@@ -69,7 +75,7 @@ stats
         v_min (m/s)     0.000435
 ```
 
-***Tip:*** On UNIX-like systems, pipe the output to `less` to get a more comfortable view. If you don't want any output except warnings and errors, use `--silent`.
+***Tip:*** On UNIX-like systems, pipe the output to `less` to get a more comfortable view when loading multiple trajectories. If you don't want any output except warnings and errors, use `--silent`.
 
 ## Plotting
 
