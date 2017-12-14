@@ -19,7 +19,7 @@ command bag bagfile-path reference-topic estimated-topic [options]
 For more details on the command line interfaces, use the `--help` flag - e.g. `evo_rpe euroc --help`. 
 
 ## Tutorials
-A good start to get a feeling for the concepts behind the apps is the interactive [Jupyter notebook](http://jupyter.readthedocs.io/en/latest/install.html) `metrics_tutorial.ipynb` that you can find in the source code folder [here](https://github.com/MichaelGrupp/evo/tree/master/evo). 
+A good start to get a feeling for the concepts behind the apps is the interactive [Jupyter notebook](http://jupyter.readthedocs.io/en/latest/install.html) `metrics_tutorial.ipynb` that you can find [here](https://github.com/MichaelGrupp/evo/tree/master/notebooks). 
 
 Very simple Bash-script demos for the command line apps that show examples for different use cases are also provided in the repository, see [here](https://github.com/MichaelGrupp/evo/tree/master/evo/test/demos).
 
