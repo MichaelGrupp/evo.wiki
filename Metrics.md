@@ -38,7 +38,7 @@ Absolute pose error, often used as absolute trajectory error. Corresponding pose
 
 ## `evo_rpe`
 
-Instead of a direct comparison of absolute poses, the relative pose error compares motions ("pose deltas"). This metric gives insights about the local accuracy, i.e. the drift. For example, the translational or rotational drift per meter can be evlauated:
+Instead of a direct comparison of absolute poses, the relative pose error compares motions ("pose deltas"). This metric gives insights about the local accuracy, i.e. the drift. For example, the translational or rotational drift per meter can be evaluated:
 
 `evo_rpe tum reference.txt estimate.txt --pose_relation angle_deg --delta 1 --delta_unit m`
 
