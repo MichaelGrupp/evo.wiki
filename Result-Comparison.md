@@ -10,4 +10,4 @@ The "result files" are zip files in a special [format](https://github.com/Michae
 
 ## `evo_res`
 
-You can load multiple of those result files with `evo_res` to compare the different results. To avoid wrong comparisons, it will warn you if thinks that you compare files that were generate by different metrics (unless `--no_warnings` is specified).
+You can load multiple of those result files with `evo_res` to compare the different results. To avoid wrong comparisons, it will warn you if it thinks that you compare files that were generate by different metrics (unless `--no_warnings` is specified).
