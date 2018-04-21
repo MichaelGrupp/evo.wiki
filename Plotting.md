@@ -17,7 +17,7 @@ evo_config set plot_seaborn_style whitegrid
 
 The default font doesn't really fit to the rest of our paper, which uses a small serif font. We can switch to a smaller serif font by calling:
 ```
-evo_config set plot_fontfamily serif plot_fontscale 0.75
+evo_config set plot_fontfamily serif plot_fontscale 0.85
 ```
 
 To match the smaller font, we also reduce the line width:
