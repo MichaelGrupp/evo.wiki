@@ -9,7 +9,7 @@ This is an example walkthrough for how you could theoretically change the plot s
 ### 1. Set the plot grid and background
 
 The default plot settings have a dark background. This looks good on the screen, but is not suitable for printing. We can change the background to a grid with white background by changing the style parameter of [Seaborn](https://seaborn.pydata.org/) with:
-```bash
+```
 evo_config set plot_seaborn_style whitegrid
 ```
 
