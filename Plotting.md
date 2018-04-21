@@ -1,6 +1,6 @@
 There are several settings that allow you to change the appearance of plots.
 
-In the command line apps, take a look at parameters like `--plot`, `--plot_mode` etc. More general, package-wide settings can be set via `evo_config set` - have a look at the "Configuration" section of the Wiki on how to use this.
+In the command line apps, take a look at parameters like `--plot`, `--plot_mode` etc. More general, package-wide settings can be set via `evo_config set` (see "Configuration" section). Have a look at `evo_config show` to see all available settings and their current values.
 
 ## Example configuration for print-quality plots
 
@@ -18,6 +18,11 @@ evo_config set plot_seaborn_style whitegrid
 The default font doesn't really fit to the rest of our paper, which uses a small serif font. We can switch to a smaller serif font by calling:
 ```
 evo_config set plot_fontfamily serif plot_fontscale 0.75
+```
+
+To match the smaller font, we also reduce the line width:
+```
+evo_config set plot_linewidth 1.0
 ```
 
 ### 3. Set the default figure size
