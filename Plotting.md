@@ -29,7 +29,7 @@ evo_config set plot_linewidth 1.0
 
 You can adjust the default plot figure size, too. For example to a width of 5 and a height of 4.5:
 ```
-evo_config set plot_fontfamily serif plot_figsize 5 4.5
+evo_config set plot_figsize 5 4.5
 ```
 
 ### 4. Use LaTeX renderer
