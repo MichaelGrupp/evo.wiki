@@ -21,7 +21,7 @@ For more details on the command line interfaces, use the `--help` flag - e.g. `e
 ## Tutorials
 A good start to get a feeling for the concepts behind the apps is the interactive [Jupyter notebook](http://jupyter.readthedocs.io/en/latest/install.html) `metrics_tutorial.ipynb` that you can find [here](https://github.com/MichaelGrupp/evo/tree/master/notebooks). 
 
-Very simple Bash-script demos for the command line apps that show examples for different use cases are also provided in the repository, see [here](https://github.com/MichaelGrupp/evo/tree/master/evo/test/demos).
+Very simple Bash-script demos for the command line apps that show examples for different use cases are also provided in the repository, see [here](https://github.com/MichaelGrupp/evo/tree/master/test/demos).
 
 ## Alignment
 
@@ -46,4 +46,4 @@ Relative pose pairs are consecutive unless `--all_pairs` is specified. Then, ove
 
 ## `evo_rpe-for-each`
 
-An extension of the relative pose error, similar to the odometry metric proposed by the KITTI benchmark. The relative pose error for each possible sub-sequence from multiple sub-sequence "bins" is calculated. For each bin (e.g. a certain path length delta), matching relative pose pairs are searched that deviate less than a corresponding relative tolerance from the bin. Run the [demo bash script](https://github.com/MichaelGrupp/evo/blob/master/evo/test/demos/rpe-for-each_demo.sh) for an example.
+An extension of the relative pose error, similar to the odometry metric proposed by the KITTI benchmark. The relative pose error for each possible sub-sequence from multiple sub-sequence "bins" is calculated. For each bin (e.g. a certain path length delta), matching relative pose pairs are searched that deviate less than a corresponding relative tolerance from the bin. Run the [demo bash script](https://github.com/MichaelGrupp/evo/blob/master/test/demos/rpe-for-each_demo.sh) for an example.
