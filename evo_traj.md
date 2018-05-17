@@ -92,6 +92,8 @@ If you give a reference trajectory with `--ref`, you can align the other traject
 * `--align --correct_scale` or `-as` = Sim(3) Umeyama alignment (rotation, translation, scale)
 * `--correct_scale` or `-s` = scale alignment
 
+You can also align only the first `n` poses of the trajectories with `--n_to_align`, for example `--n_to_align 100`.
+
 You can also transform the poses of the trajectories with a custom 3D transformation. For this, you need a `.json` file with the translation vector and the rotation quaternion in this format:
 ```json
 {
