@@ -90,7 +90,7 @@ See [here](https://github.com/MichaelGrupp/evo/wiki/Formats#saving--exporting-to
 If you give a reference trajectory with `--ref`, you can align the other trajectories to the reference with Umeyama's method:
 * `--align` or `-a` = SE(3) Umeyama alignment (rotation, translation)
 * `--align --correct_scale` or `-as` = Sim(3) Umeyama alignment (rotation, translation, scale)
-* `--correct_scale` or `-s` = scale alignment
+* `--correct_scale` or `-s` = scale correction only
 
 You can also align only the first `n` poses of the trajectories with `--n_to_align`, for example `--n_to_align 100`.
 
