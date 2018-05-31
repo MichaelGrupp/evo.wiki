@@ -6,7 +6,7 @@ With evo, the result comparison is a separate step. This has the advantage that 
 
 The workflow is that you run the metrics for each trajectory and save the results individually in files by specifying the `--save_results` argument in the metric app. Have a look at the [README.md](https://github.com/MichaelGrupp/evo#example-workflow) for an example.
 
-The "result files" are serialized `Result` objects stored in zip [format](https://github.com/MichaelGrupp/evo/wiki/Formats#result-zip-files-for-evo_res) that can be read by `evo_res`.
+The "result files" are serialized `Result` objects stored in a zip [format](https://github.com/MichaelGrupp/evo/wiki/Formats#result-zip-files-for-evo_res) that can be read by `evo_res`.
 
 ## `evo_res`
 
