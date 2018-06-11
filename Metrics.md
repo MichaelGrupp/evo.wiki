@@ -2,7 +2,6 @@ These built-in command line apps let you evaluate estimated trajectories against
 
 * `evo_ape`
 * `evo_rpe`
-* `evo_rpe-for-each`
 
 Conceptually, the command syntax is as follows:
 ```
@@ -43,7 +42,3 @@ Instead of a direct comparison of absolute poses, the relative pose error compar
 `evo_rpe tum reference.txt estimate.txt --pose_relation angle_deg --delta 1 --delta_unit m`
 
 Relative pose pairs are consecutive unless `--all_pairs` is specified. Then, overlapping relative pose pairs are used.
-
-## `evo_rpe-for-each`
-
-An extension of the relative pose error, similar to the odometry metric proposed by the KITTI benchmark. The relative pose error for each possible sub-sequence from multiple sub-sequence "bins" is calculated. For each bin (e.g. a certain path length delta), matching relative pose pairs are searched that deviate less than a corresponding relative tolerance from the bin. Run the [demo bash script](https://github.com/MichaelGrupp/evo/blob/master/test/demos/rpe-for-each_demo.sh) for an example.
