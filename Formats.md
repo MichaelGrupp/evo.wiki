@@ -1,6 +1,6 @@
 ## Trajectories
 
-Executables that load trajectories support different formats. There, you can specify the format you want to use with the mode switch (2nd argument) - e.g. `evo_traj tum ...` or `evo_traj kitti ...`. Below are some infos about the different file formats.
+Executables that load trajectories support different formats. You can specify the format you want to use with the mode switch (2nd argument), for example: `evo_traj tum ...` or `evo_traj kitti ...`. This document provides information about these file formats.
 
 ***Tip:*** *if you don't know which format you should use for your SLAM algorithm, use the TUM format. It's simple, but can be converted to any other format later and doesn't require ROS.*
 
