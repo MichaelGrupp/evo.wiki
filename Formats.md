@@ -92,6 +92,8 @@ evo_traj tum traj_1.txt traj_2.txt traj_3.txt --save_as_bag
 
 There is no `--save_as_euroc` option because the EuRoC format only makes sense for the ground truth of the EuRoC dataset.
 
+**Note:** Prior to version 1.0.5, there was a bug with the quaternions if TUM files were exported. Make sure your version is at least `v1.0.5` with `evo pkg --version` or upgrade.
+
 ---
 
 ## Result zip files for `evo_res`
