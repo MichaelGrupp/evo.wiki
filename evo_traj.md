@@ -87,7 +87,7 @@ See [here](https://github.com/MichaelGrupp/evo/wiki/Formats#saving--exporting-to
 
 ## Alignment and transformation
 
-## Geometric alignment
+### Geometric alignment
 
 If you give a reference trajectory with `--ref`, you can align the other trajectories to the reference with Umeyama's method:
 * `--align` or `-a` = SE(3) Umeyama alignment (rotation, translation)
@@ -96,7 +96,7 @@ If you give a reference trajectory with `--ref`, you can align the other traject
 
 The [alignment_demo.py](https://github.com/MichaelGrupp/evo/blob/master/doc/alignment_demo.py) script shows the different types of alignment with an example trajectory. It's also possible to align only the first `n` poses of the trajectories with `--n_to_align`, for example `--n_to_align 100`.
 
-## Temporal alignment
+### Temporal alignment
 
 This is done by searching the best matching timestamps between the reference and the other trajectories. All trajectories are then reduced to the best matching timestamps. If no matches are found, an error is thrown. The options for this step are:
 
@@ -105,7 +105,7 @@ This is done by searching the best matching timestamps between the reference and
 
 All geometric alignment methods (`--align`, `--correct_scale`) do this automatically to do point registration. You can also just synchronize the timestamps of the trajectories without any geometric alignment with `--sync`.
 
-## Transformations
+### Transformations
 
 You can also transform the poses of the trajectories with a custom 3D transformation. For this, you need a `.json` file with the translation vector and the rotation quaternion in this format:
 ```json
