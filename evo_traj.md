@@ -87,12 +87,25 @@ See [here](https://github.com/MichaelGrupp/evo/wiki/Formats#saving--exporting-to
 
 ## Alignment and transformation
 
+## Geometric alignment
+
 If you give a reference trajectory with `--ref`, you can align the other trajectories to the reference with Umeyama's method:
 * `--align` or `-a` = SE(3) Umeyama alignment (rotation, translation)
 * `--align --correct_scale` or `-as` = Sim(3) Umeyama alignment (rotation, translation, scale)
 * `--correct_scale` or `-s` = scale correction only
 
 The [alignment_demo.py](https://github.com/MichaelGrupp/evo/blob/master/doc/alignment_demo.py) script shows the different types of alignment with an example trajectory. It's also possible to align only the first `n` poses of the trajectories with `--n_to_align`, for example `--n_to_align 100`.
+
+## Temporal alignment
+
+This is done by searching the best matching timestamps between the reference and the other trajectories. All trajectories are then reduced to the best matching timestamps. If no matches are found, an error is thrown. The options for this step are:
+
+* `--t_offset`: add a constant timestamp offset (not adding to --ref trajectory) - default: 0.0s
+* `--t_max_diff`: maximum timestamp difference for data association - default: 0.01s
+
+All geometric alignment methods (`--align`, `--correct_scale`) do this automatically to do point registration. You can also just synchronize the timestamps of the trajectories without any geometric alignment with `--sync`.
+
+## Transformations
 
 You can also transform the poses of the trajectories with a custom 3D transformation. For this, you need a `.json` file with the translation vector and the rotation quaternion in this format:
 ```json
