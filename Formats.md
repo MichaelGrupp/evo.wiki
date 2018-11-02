@@ -10,11 +10,12 @@ Executables that load trajectories support different formats. You can specify th
 
 ***Note:*** *requires a ROS installation*
 
-Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped` messages are supported.
+Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped` and `nav_msgs/Odometry` messages are supported.
 
 More infos:
 * http://wiki.ros.org/Bags
 * http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html
+* http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html
 
 ---
 
