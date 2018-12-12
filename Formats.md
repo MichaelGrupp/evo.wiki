@@ -77,6 +77,8 @@ The following combinations are possible:
 | `kitti` | no (no timestamps) | yes               | no (no timestamps) |
 | `tum`   | yes                | yes               | yes                |
 
+> exported ROS bag files will contain `geometry_msgs/PoseStamped` messages
+
 Example:
 ```bash
 # export a EuRoC groundtruth file to a TUM trajectory
