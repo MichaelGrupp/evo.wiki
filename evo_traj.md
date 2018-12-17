@@ -16,7 +16,7 @@ evo_traj tum traj_1.txt traj_2.txt traj_3.txt
 ```
 (here, you could also use glob notation on a UNIX-like system: `evo_traj tum traj_*`)
 
-In case of a ROS bagfile, you give the `.bag` file path followed by the names of the `geometry_msgs/PoseStamped` topics you want to use:
+In case of a ROS bagfile, you give the `.bag` file path followed by the names of the topics you want to use:
 ```
 evo_traj bag ROS_example.bag groundtruth ORB-SLAM S-PTAM
 ```
