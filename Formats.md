@@ -74,8 +74,10 @@ The following combinations are possible:
 |-------|:--------------------:|:-------------------:|:--------------------:|
 | `bag`   | yes                | yes               | yes                |
 | `euroc` | yes                | yes               | yes                |
-| `kitti` | no (no timestamps) | yes               | no (no timestamps) |
+| `kitti` | no (no timestamps) | yes               | no (no timestamps)* |
 | `tum`   | yes                | yes               | yes                |
+
+> *... but you can use [this script](https://github.com/MichaelGrupp/evo/blob/master/contrib/kitti_poses_and_timestamps_to_trajectory.py) together with the timestamp files of the KITTI dataset
 
 > exported ROS bag files will contain `geometry_msgs/PoseStamped` messages
 
