@@ -10,12 +10,13 @@ Executables that load trajectories support different formats. You can specify th
 
 ***Note:*** *requires a ROS installation*
 
-Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped`, `geometry_msgs/PoseWithCovarianceStamped` and `nav_msgs/Odometry` messages are supported. evo only reads the trajectory, thus covariance or twist aren't used.
+Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped`, `geometry_msgs/TransformStamped`, `geometry_msgs/PoseWithCovarianceStamped` and `nav_msgs/Odometry` messages are supported. evo only reads the trajectory, thus covariance or twist aren't used.
 
 More infos:
 * http://wiki.ros.org/Bags
 * http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html
 * http://docs.ros.org/api/geometry_msgs/html/msg/PoseWithCovarianceStamped.html
+* http://docs.ros.org/api/geometry_msgs/html/msg/TransformStamped.html
 * http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html
 
 or run: `rosmsg show geometry_msgs/PoseStamped`
