@@ -6,6 +6,11 @@ In the command line apps, take a look at parameters like `--plot`, `--plot_mode`
 
 This is an example walkthrough for how you could theoretically change the plot settings to produce high-quality plots for print (thesis, paper...).
 
+<p align="center">
+  <img src="images/plot_style_default.png" height="300" />
+  <img src="images/plot_style_changed.png" height="300" /> 
+</p>
+
 ### 1. Set the plot grid and background
 
 The default plot settings have a dark background. This looks good on the screen, but is not suitable for printing. We can change the background to a grid with white background by changing the style parameter of [Seaborn](https://seaborn.pydata.org/) with:
