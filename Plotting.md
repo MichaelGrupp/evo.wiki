@@ -30,6 +30,11 @@ To match the smaller font, we also reduce the line width:
 evo_config set plot_linewidth 1.0
 ```
 
+There are some other things you can change, for example the line style of the reference trajectory:
+```
+evo_config set plot_reference_linestyle -
+```
+
 ### 3. Set the default figure size
 
 You can adjust the default plot figure size, too. For example to a width of 5 and a height of 4.5:
