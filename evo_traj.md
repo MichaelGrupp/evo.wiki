@@ -10,7 +10,7 @@ etc.
 
 ## Basics
 
-`evo_traj` can open as many trajectories as you want. In case of a text based trajectory format (`tum`, `euroc`, `kitti` - see also the [formats chapter](Formats.md)) you give the trajectory files as arguments, for example:
+`evo_traj` can open as many trajectories as you want. In case of a text based trajectory format (`tum`, `euroc`, `kitti` - see also the [formats chapter](https://github.com/MichaelGrupp/evo/wiki/Formats)) you give the trajectory files as arguments, for example:
 ```
 evo_traj tum traj_1.txt traj_2.txt traj_3.txt
 ```
