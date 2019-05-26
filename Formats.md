@@ -34,6 +34,8 @@ In `euroc` mode, evo's metrics require you to give the reference in the EuRoC fo
 
 More infos: http://projects.asl.ethz.ch/datasets/doku.php?id=kmavvisualinertialdatasets#the_euroc_mav_dataset
 
+**WARNING** be careful with the EuRoC dataset coordinate frames (ground truth, IMU, camera...), because they have different axis conventions.
+
 ---
 
 ### `kitti` - KITTI dataset pose format
