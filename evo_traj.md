@@ -100,6 +100,8 @@ The [alignment_demo.py](https://github.com/MichaelGrupp/evo/blob/master/doc/alig
   <img src="images/alignment_types.png" height="300" />
 </p>
 
+**New since v1.5.0:** A simple origin alignment that can be useful for drift/loop closure evaluation is available with `--align_origin`. This is not based on the Umeyama algorithm.
+
 ### Temporal alignment
 
 This is done by searching the best matching timestamps between the reference and the other trajectories. All trajectories are then reduced to the best matching timestamps. If no matches are found, an error is thrown. The options for this step are:
