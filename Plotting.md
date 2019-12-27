@@ -57,3 +57,18 @@ You may need to change the `plot_texsystem` parameter to the LaTeX system that's
 ```
 evo_config reset
 ```
+
+## Coordinate axis markers
+
+Coordinate axis markers can be activated by setting `plot_axis_marker_scale` to a non-zero value, for example: 
+
+```
+evo_config set plot_axis_marker_scale 0.1
+``` 
+
+You probably need to play around with this scale value to adjust it to the size of your trajectories. Set it to `0` again if you don't need it anymore.
+
+<p align="center">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/markers.png" height="300" />
+</p>
+
