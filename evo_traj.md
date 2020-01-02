@@ -81,6 +81,8 @@ stats
 
 Append `-p` or `--plot` to your command to plot the trajectories. You can specify the view with `--plot_mode` - e.g. `--plot_mode xz` for a 2D view at the x and z axes or `--plot_mode xyz` for a 3D view. In any case, there's also a second tab in the plot window with the x, y and z values plotted individually and a third one with roll, pitch and yaw angles (xyz-convention).
 
+See also here for further information: [Plotting](https://github.com/MichaelGrupp/evo/wiki/Plotting)
+
 ## Exporting
 
 See [here](https://github.com/MichaelGrupp/evo/wiki/Formats#saving--exporting-to-other-formats).
