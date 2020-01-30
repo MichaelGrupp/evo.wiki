@@ -72,3 +72,30 @@ You probably need to play around with this scale value to adjust it to the size 
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/markers.png" height="300" />
 </p>
 
+
+## 2D ROS maps
+
+You can insert 2D maps that follow the ROS map_server format into plots.
+The format is described here: http://wiki.ros.org/map_server#Map_format
+
+Given that you have such a pair of files (map.pgm and map.yaml), just add `--ros_map_yaml map.yaml` and the map will be shown in addition to the trajectories:
+
+<p align="center">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/ros_map.png" height="300" />
+</p>
+
+Note that this follows the ROS convention:
+- the map is assumed to be in the x-y plane, so it will be only shown in the xy/yx plot modes
+- the image will be transformed to the x-y plane's origin as specified in the .yaml file
+
+In the above image the unknown cells of the map grid are not shown.
+To make this work, you might have to tweak the setting for the uint8 value that represents unknown cells in a ROS map image.
+ROS' standard map_saver uses 205, other tools might not (for example, Cartographer uses 128 for images of probability grids):
+```
+evo_config set ros_map_unknown_cell_value 128
+```
+
+But this can also be completely disabled. Then the bounding box of the map will be visible.
+```
+evo_config set ros_map_unknown_cell_value false
+```
