@@ -83,7 +83,7 @@ evo_config set plot_pose_correspondences true
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/pose_corr_markers.png" height="300" />
+  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/pose_corr_markers.png" height="350" />
 </p>
 
 ## 2D ROS maps
