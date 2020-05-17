@@ -72,6 +72,19 @@ You probably need to play around with this scale value to adjust it to the size 
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/markers.png" height="300" />
 </p>
 
+## Pose correspondence markers
+
+You can enable markers that connect the reference trajectory's poses with the corresponding poses in the other trajectories. This setting applies to `evo_ape` and `evo_rpe`, but also to `evo_traj` if you specify a `--ref` reference and the other trajectories are either synced or aligned.
+
+Activate:
+
+```
+evo_config set plot_pose_correspondences true
+```
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/pose_corr_markers.png" height="300" />
+</p>
 
 ## 2D ROS maps
 
