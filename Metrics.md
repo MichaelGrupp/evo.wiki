@@ -14,6 +14,7 @@ In case of a ROS bagfile, the syntax is slightly different:
 ```
 command bag bagfile-path reference-topic estimated-topic [options] 
 ```
+TF topics are also supported, see [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag---ros-bagfile).
 
 For more details on the command line interfaces, use the `--help` flag - e.g. `evo_rpe euroc --help`. 
 
