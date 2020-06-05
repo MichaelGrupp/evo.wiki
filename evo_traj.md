@@ -20,7 +20,7 @@ In case of a ROS bagfile, you give the `.bag` file path followed by the names of
 ```
 evo_traj bag ROS_example.bag groundtruth ORB-SLAM S-PTAM
 ```
-You can also use the `--all_topics` option to load all trajectories inside the bagfile.
+You can also use the `--all_topics` option to load all trajectories inside the bagfile. TF topics can be used with a special syntax described [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag---ros-bagfile)
 
 A reference trajectory can be marked with `--ref`:
 ```
