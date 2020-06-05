@@ -13,7 +13,7 @@ Executables that load trajectories support different formats. You can specify th
 Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped`, `geometry_msgs/TransformStamped`, `geometry_msgs/PoseWithCovarianceStamped` and `nav_msgs/Odometry` messages are supported. evo only reads the trajectory, thus covariance or twist aren't used.
 
 **New since v1.9:** TF topics are now also supported. You can load the trajectory of a TF transform in the command line apps with specifier `<topic>:<parent_frame>.<child_frame>`.
-E.g. `evo_traj bag my_data.bag /tf:map.base_link /tf:odom.base_link` will load the trajectories of the transform chain "map to base_link" and "odom to base_link" from the topic `tf`.
+E.g. `evo_traj bag my_data.bag /tf:map.base_link /tf:odom.base_link` will load the trajectories of the transform chain "map to base_link" and "odom to base_link" from the topic `/tf`.
 
 More infos:
 * http://wiki.ros.org/Bags
