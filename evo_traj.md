@@ -18,7 +18,7 @@ evo_traj tum traj_1.txt traj_2.txt traj_3.txt
 
 In case of a ROS bagfile, you give the `.bag` file path followed by the names of the topics you want to use:
 ```
-evo_traj bag ROS_example.bag /odom /robot_pose /tf:map.base_link
+evo_traj bag data.bag /odom /robot_pose /tf:map.base_link
 ```
 You can also use the `--all_topics` option to load all trajectories inside the bagfile. TF topics can be used with a special syntax described [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag---ros-bagfile)
 
