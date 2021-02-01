@@ -50,7 +50,7 @@ evo_config set plot_usetex
 ```
 You may need to change the `plot_texsystem` parameter to the LaTeX system that's installed on your machine if this doesn't work on the first try, see `evo_config show`.
 
-**Advanced:** plots can be also exported (`--save_plot`) in pgf format: `evo_config set plot_export_format pgf`.
+**Advanced:** plots can be also exported in pgf format (`--save_plot plot.pgf`).
 
 ### 5. Restore default settings
 
