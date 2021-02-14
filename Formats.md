@@ -26,7 +26,7 @@ or run: `rosmsg show geometry_msgs/PoseStamped`
 
 ---
 
-### `euroc` - EuRoC MAV dataset format
+### `euroc` - EuRoC MAV dataset format (also used in TUM VI dataset)
 Every sequence of the EuRoC MAV dataset has `.csv` files with various ground truth information. For us, only the first columns with the ground truth's trajectory are important (timestamps, positions and orientations).
 
 You can find these files in the sequence folder: `<sequence>/mav0/state_groundtruth_estimate0/data.csv`
@@ -68,6 +68,8 @@ timestamp x y z q_x q_y q_z q_w
 ```
 
 More infos: https://vision.in.tum.de/data/datasets/rgbd-dataset/file_formats
+
+> **NOTE:** the [TUM visual inertial dataset](https://vision.in.tum.de/data/datasets/visual-inertial-dataset) provides groundtruth data in a similar format like the EuRoC MAV dataset. With evo 1.13.4 or later you can use the `euroc` mode also for this dataset.
 
 ---
 ## Saving / Exporting to other formats
