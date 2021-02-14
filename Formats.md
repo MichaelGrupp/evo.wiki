@@ -69,7 +69,7 @@ timestamp x y z q_x q_y q_z q_w
 
 More infos: https://vision.in.tum.de/data/datasets/rgbd-dataset/file_formats
 
-> **NOTE:** the [TUM visual inertial dataset](https://vision.in.tum.de/data/datasets/visual-inertial-dataset) provides groundtruth data in a similar format like the EuRoC MAV dataset. With evo 1.13.4 or later you can use the `euroc` mode also for this dataset.
+> **NOTE:** the [TUM visual inertial dataset](https://vision.in.tum.de/data/datasets/visual-inertial-dataset) provides groundtruth data in a similar format like the EuRoC MAV dataset. It is _not_ using the TUM RGB-D trajectory format for the groundtruth. With evo 1.13.4 or later you can use the `euroc` mode also for this dataset.
 
 ---
 ## Saving / Exporting to other formats
