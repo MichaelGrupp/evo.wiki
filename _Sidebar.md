@@ -1,4 +1,5 @@
 ## Usage
+* [File Formats](https://github.com/MichaelGrupp/evo/wiki/Formats)
 * [evo_traj](https://github.com/MichaelGrupp/evo/wiki/evo_traj)
 * [Metrics](https://github.com/MichaelGrupp/evo/wiki/Metrics)
 * [Result Comparison](https://github.com/MichaelGrupp/evo/wiki/Result-Comparison)
