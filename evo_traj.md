@@ -99,7 +99,7 @@ If you give a reference trajectory with `--ref`, you can align the other traject
 The [alignment_demo.py](https://github.com/MichaelGrupp/evo/blob/master/doc/alignment_demo.py) script shows the different types of alignment with an example trajectory. It's also possible to align only the first `n` poses of the trajectories with `--n_to_align`, for example `--n_to_align 100`.
 
 <p align="center">
-  <img src="images/alignment_types.png" height="300" />
+  <img src="images/alignment_types.png" height="500" />
 </p>
 
 **New since v1.5.0:** A simple origin alignment that can be useful for drift/loop closure evaluation is available with `--align_origin`. This is not based on the Umeyama algorithm.
