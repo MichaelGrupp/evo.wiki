@@ -77,12 +77,13 @@ In general, you can export trajectories to other formats with `evo_traj` using t
 
 The following combinations are possible:
 
-|       | `--save_as_bag`    | `--save_as_kitti` | `--save_as_tum`    |
-|-------|:--------------------:|:-------------------:|:--------------------:|
-| `bag`   | yes                | yes               | yes                |
-| `euroc` | yes                | yes               | yes                |
-| `kitti` | no (no timestamps) | yes               | no (no timestamps)* |
-| `tum`   | yes                | yes               | yes                |
+|       | `--save_as_bag`    | `--save_as_kitti` | `--save_as_tum`    | `--save_as_bag2`  |
+|-------|:--------------------:|:-------------------:|:--------------------:|:--------------------:|
+| `bag`   | yes                | yes               | yes                | yes                |
+| `euroc` | yes                | yes               | yes                | yes                |
+| `kitti` | no (no timestamps) | yes               | no (no timestamps)* | no (no timestamps) |
+| `tum`   | yes                | yes               | yes                | yes                |
+| `bag2`   | yes                | yes               | yes                | yes                |
 
 > *... but you can use [this script](https://github.com/MichaelGrupp/evo/blob/master/contrib/kitti_poses_and_timestamps_to_trajectory.py) together with the timestamp files of the KITTI dataset
 
