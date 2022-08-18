@@ -64,7 +64,8 @@ Coordinate axis markers can be activated by setting `plot_axis_marker_scale` to 
 
 ```
 evo_config set plot_axis_marker_scale 0.1
-``` 
+```
+Reference trajectories have a separate parameter `plot_reference_axis_marker_scale`.
 
 You probably need to play around with this scale value to adjust it to the size of your trajectories. Set it to `0` again if you don't need it anymore.
 
