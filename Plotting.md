@@ -123,19 +123,19 @@ You can define how the viewport will change when you plot a map by choosing one 
 evo_config set ros_map_viewport {keep_unchanged, update, zoom_to_map}`.
 ```
 
-## keep_unchanged
+#### keep_unchanged
 
 <p align="left">
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/keep_unchanged.png" width="600" />
 </p>
 
-## update
+#### update
 
 <p align="left">
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/update.png" width="600" />
 </p>
 
-## zoom_to_map
+#### zoom_to_map
 
 <p align="left">
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/zoom_to_map.png" width="600" />
