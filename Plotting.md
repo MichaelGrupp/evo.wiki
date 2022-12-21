@@ -102,6 +102,8 @@ Note that this follows the ROS convention:
 - the map is assumed to be in the x-y plane, so it will be only shown in the xy/yx plot modes
 - the image will be transformed to the x-y plane's origin as specified in the .yaml file
 
+### Masking
+
 In the above image the unknown cells of the map grid are not shown.
 To make this work, you might have to tweak the setting for the uint8 value that represents unknown cells in a ROS map image.
 ROS' standard map_saver uses 205, other tools might not (for example, Cartographer uses 128 for images of probability grids):
@@ -113,3 +115,29 @@ But this can also be completely disabled. Then the bounding box of the map will 
 ```
 evo_config set ros_map_unknown_cell_value false
 ```
+
+### Viewport
+
+You can define how the viewport will change when you plot a map by choosing one of the settings:
+```
+evo_config set ros_map_viewport {keep_unchanged, update, zoom_to_map}`.
+```
+
+## keep_unchanged
+
+<p align="left">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/keep_unchanged.png" width="600" />
+</p>
+
+## update
+
+<p align="left">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/update.png" width="600" />
+</p>
+
+## zoom_to_map
+
+<p align="left">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/zoom_to_map.png" width="600" />
+</p>
+
