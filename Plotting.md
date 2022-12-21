@@ -120,8 +120,9 @@ evo_config set ros_map_unknown_cell_value false
 
 You can define how the viewport will change when you plot a map by choosing one of the settings:
 ```
-evo_config set ros_map_viewport {keep_unchanged, update, zoom_to_map}`.
+evo_config set ros_map_viewport {keep_unchanged, update, zoom_to_map}
 ```
+This is especially useful when saving plots automatically and you don't want to edit the view manually all the time.
 
 #### keep_unchanged
 
