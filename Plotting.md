@@ -113,7 +113,7 @@ evo_config set ros_map_unknown_cell_value 128
 
 But this can also be completely disabled. Then the bounding box of the map will be visible.
 ```
-evo_config set ros_map_unknown_cell_value false
+evo_config set ros_map_enable_masking false
 ```
 
 ### Viewport
