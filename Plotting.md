@@ -73,6 +73,18 @@ You probably need to play around with this scale value to adjust it to the size 
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/markers.png" height="300" />
 </p>
 
+## Start and end markers
+
+```
+evo_config set plot_start_end_markers true
+```
+
+Start is marked with a circle, the end with a cross.
+
+<p align="center">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/start_end_markers.png" height="300" />
+</p>
+
 ## Pose correspondence markers
 
 You can enable markers that connect the reference trajectory's poses with the corresponding poses in the other trajectories. This setting applies to `evo_ape` and `evo_rpe`, but also to `evo_traj` if you specify a `--ref` reference and the other trajectories are either synced or aligned.
