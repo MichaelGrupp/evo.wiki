@@ -39,6 +39,14 @@ A simple origin alignment that can be useful for drift/loop closure evaluation i
 
 Absolute pose error, often used as absolute trajectory error. Corresponding poses are directly compared between estimate and reference given a pose relation. Then, statistics for the whole trajectory are calculated. This is useful to test the global consistency of a trajectory.
 
+Example:
+
+```
+evo_ape tum reference.txt estimate.txt --align
+```
+
+Append `--help` to the command to see all available options.
+
 ## `evo_rpe`
 
 Instead of a direct comparison of absolute poses, the relative pose error compares motions ("pose deltas"). This metric gives insights about the local accuracy, i.e. the drift. For example, the translational or rotational drift per meter can be evaluated:
@@ -48,3 +56,5 @@ evo_rpe tum reference.txt estimate.txt --pose_relation angle_deg --delta 1 --del
 ```
 
 Relative pose pairs are consecutive unless `--all_pairs` is specified. Then, overlapping relative pose pairs are used.
+
+Append `--help` to the command to see all available options.
