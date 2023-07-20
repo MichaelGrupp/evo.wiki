@@ -99,6 +99,19 @@ evo_config set plot_pose_correspondences true
   <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/pose_corr_markers.png" height="350" />
 </p>
 
+## Changing the length unit
+
+You can scale the axis ticks of trajectory plots to a different length unit. This can be useful if you have data at very small scale (`cm`, `mm`; e.g. from a phone) or very large (`km`; e.g. from a car). Note that this does not alter the data, it only changes the plot appearance.
+
+Example:
+
+```
+evo_config set plot_trajectory_length_unit km
+```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/length_unit_km.png" height="350" />
+</p>
+
 ## 2D ROS maps
 
 You can insert 2D maps that follow the ROS map_server format into plots.
