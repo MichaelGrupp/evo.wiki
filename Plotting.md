@@ -109,7 +109,8 @@ Example:
 evo_config set plot_trajectory_length_unit km
 ```
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/length_unit_km.png" height="350" />
+  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/length_unit_km.png" />
+  <img src="https://raw.githubusercontent.com/MichaelGrupp/evo/master/doc/assets/length_unit_km_xyz.png" />
 </p>
 
 ## 2D ROS maps
