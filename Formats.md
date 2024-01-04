@@ -13,7 +13,7 @@ Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped`, `geome
 Example usage:
 
 ```
-evo_traj bag /odom /pose
+evo_traj bag my_data.bag /odom /pose
 ```
 
 **New since v1.9:** TF topics are now also supported. You can load the trajectory of a TF transform in the command line apps with specifier `<topic>:<parent_frame>.<child_frame>`.
