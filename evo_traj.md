@@ -118,6 +118,17 @@ This is done by searching the best matching timestamps between the reference and
 
 All geometric alignment methods (`--align`, `--correct_scale`) do this automatically to do point registration. You can also just synchronize the timestamps of the trajectories without any geometric alignment with `--sync`.
 
+### Projection
+
+You can project the poses into a plane with `--project_to_plane` and the desired plane (xy, xz or yz). For example, `--project_to_plane xy`:
+
+<p align="center">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/projection_demo_unprojected.png" height="300" />
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/projection_demo_projected.png" height="300" />
+</p>
+
+***Note***: Projection is done before any potential [geometric alignment](https://github.com/MichaelGrupp/evo/wiki/evo_traj#geometric-alignment).
+
 ### Transformations
 
 You can also transform the poses of the trajectories with a custom 3D transformation. For this, you need a `.json` file with the translation vector and the rotation quaternion in this format:
