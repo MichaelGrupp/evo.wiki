@@ -35,6 +35,10 @@ Scale or Sim(3) alignment is usually required for monocular SLAM, where you usua
 **New since v1.5.0:** 
 A simple origin alignment that can be useful for drift/loop closure evaluation is available with `--align_origin`. This is not based on the Umeyama algorithm.
 
+## Projection
+
+3D trajectories can be projected to 2D before errors are calculated. This works [the same as in evo_traj](https://github.com/MichaelGrupp/evo/wiki/evo_traj#projection) via `--project_to_plane {xy, xz, yz}`, see the section there for details.
+
 ## `evo_ape`
 
 Absolute pose error, often used as absolute trajectory error. Corresponding poses are directly compared between estimate and reference given a pose relation. Then, statistics for the whole trajectory are calculated. This is useful to test the global consistency of a trajectory.
