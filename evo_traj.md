@@ -120,6 +120,8 @@ All geometric alignment methods (`--align`, `--correct_scale`) do this automatic
 
 ### Projection
 
+*(since v1.26.0)*
+
 You can project the poses into a plane with `--project_to_plane` and the desired plane (xy, xz or yz). For example, `--project_to_plane xy`:
 
 <p align="center">
@@ -128,6 +130,23 @@ You can project the poses into a plane with `--project_to_plane` and the desired
 </p>
 
 ***Note***: Projection is done before any potential [geometric alignment](https://github.com/MichaelGrupp/evo/wiki/evo_traj#geometric-alignment).
+
+### Downsampling and Filtering
+
+*(since v1.26.0)*
+
+Trajectories can be downsampled to a fixed maximum number of poses. This can be useful for example if you have very large data and want to improve plotting performance.
+
+```
+evo_traj tum data.txt -v --downsample 1000
+```
+
+A smarter type of filtering is a motion filter. This filters out poses that didn't move enough compared to a previous pose. This can be useful for example to remove parts of your data in which nothing interesting happened, keeping only motions that are above the translation or angle threshold.
+
+Example that filters with a threshold of 0.5m and 5 degrees:
+```
+evo_traj tum data.txt -v --motion_filter 0.5 5
+```
 
 ### Transformations
 
