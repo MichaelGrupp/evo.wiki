@@ -162,4 +162,7 @@ You can also transform the poses of the trajectories with a custom 3D transforma
   "qw": 1.0
 }
 ```
+
+You can alternatively also save 4x4 SE(3) matrices in either a text (`np.savetxt`) or binary format (`np.save`) using numpy and load them with the same command line argument as the JSON format.
+
 To apply such a transformation from the global frame, use `--transform_left <json file>`. To transform each pose from its own local frame, use `--transform_right <json file>` (this changes the shape of the trajectory if it includes a translation!).
