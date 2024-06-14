@@ -19,7 +19,7 @@ evo_traj bag my_data.bag /odom /pose
 Example usage for ROS 2 bags:
 
 ```
-evo_traj bag my_data /odom /pose
+evo_traj bag2 my_data /odom /pose
 ```
 
 **New since v1.9:** TF topics are now also supported. You can load the trajectory of a TF transform in the command line apps with specifier `<topic>:<parent_frame>.<child_frame>`.
