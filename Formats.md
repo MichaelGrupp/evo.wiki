@@ -23,6 +23,13 @@ evo_traj bag my_data.bag /tf:map.base_link /tf:odom.base_link
 ```
 loads the trajectories of the transform chains "map to base_link" and "odom to base_link" from the topic `/tf`. Note that only tf2 is supported as the old tf is [deprecated](http://wiki.ros.org/tf2/Migration).
 
+**Note on ROS dependencies:**
+* Loading pose-like topics from ROS1 or ROS2 bags with evo works on any platform without the need for a ROS installation.
+* Loading a TF trajectory requires either a ROS 1 or 2 distro, since this uses a TF buffer.
+* The TF loading feature is cross-compatible without the need to convert bagfiles between ROS versions:
+  * `evo_traj bag /tf:map.base_link` works with ROS 1 & 2
+  * `evo_traj bag2 /tf:map.base_link` also works with ROS 1 & 2
+
 More infos:
 * http://wiki.ros.org/Bags
 * https://docs.ros.org/en/galactic/Tutorials/Ros2bag/Recording-And-Playing-Back-Data.html
