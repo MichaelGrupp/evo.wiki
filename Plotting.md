@@ -41,6 +41,7 @@ You can adjust the default plot figure size, too. For example to a width of 5 an
 ```
 evo_config set plot_figsize 5 4.5
 ```
+The setting corresponds to the `figsize` of matplotlib in inches. See also: https://matplotlib.org/stable/gallery/subplots_axes_and_figures/figure_size_units.html
 
 ### 4. Use LaTeX renderer
 
