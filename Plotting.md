@@ -173,3 +173,25 @@ This is especially useful when saving plots automatically and you don't want to 
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/zoom_to_map.png" width="600" />
 </p>
 
+## Geographic Map Tiles
+
+If you have geo-referenced data, you can add a map tile to the plot. Map tiles are downloaded at runtime using the [contextily](https://contextily.readthedocs.io/en/latest/) library. 
+
+Example plot using [UTM-referenced data](https://github.com/MichaelGrupp/evo/blob/master/test/data/georeferenced.tum):
+
+```
+evo_traj tum georeferenced.tum --plot_mode xy --plot --map_tile epsg:32632
+```
+
+<p align="left">
+  <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/map_tile_osm.png" width="600" />
+</p>
+
+The default map tile provider is `OpenStreetMap.Mapnik`. You can choose different [map tile providers](https://xyzservices.readthedocs.io/en/stable/introduction.html) that are supported by contextily / xyzservices. These can be set in evo using the `map_tile_provider` parameter. Example:
+```
+evo_config set map_tile_provider CartoDB.Positron
+```
+Some providers may require an API token. Then you additionally also need to set the token:
+```
+evo_config set map_tile_provider HEREv3.basicMap map_tile_api_token <your token>
+```
