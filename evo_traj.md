@@ -20,7 +20,7 @@ In case of a ROS bagfile, you give the file path followed by the names of the to
 ```
 evo_traj bag data.bag /groundtruth /odom /tf:map.base_link
 ```
-or, with a ROS2 bags:
+or, with a ROS2 bag:
 ```
 evo_traj bag2 data /groundtruth /odom /tf:map.base_link
 ```
@@ -84,7 +84,9 @@ stats
 
 ## Plotting
 
-Append `-p` or `--plot` to your command to plot the trajectories. You can specify the view with `--plot_mode` - e.g. `--plot_mode xz` for a 2D view at the x and z axes or `--plot_mode xyz` for a 3D view. In any case, there's also a second tab in the plot window with the x, y and z values plotted individually and a third one with roll, pitch and yaw angles (xyz-convention).
+Append `-p` or `--plot` to your command to plot the trajectories. You can specify the view with `--plot_mode` - e.g. `--plot_mode xz` for a 2D view at the x and z axes or `--plot_mode xyz` for a 3D view. Use `evo_config set plot_mode_default xy` to permanently change the default view.
+
+In any case, there's also a second tab in the plot window with the x, y and z values plotted individually and a third one with roll, pitch and yaw angles (xyz-convention). If timestamps are present, velocities will be plotted too.
 
 See also here for further information: [Plotting](https://github.com/MichaelGrupp/evo/wiki/Plotting)
 
