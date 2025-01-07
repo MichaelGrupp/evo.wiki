@@ -131,7 +131,7 @@ You can project the poses into a plane with `--project_to_plane` and the desired
   <img src="https://github.com/MichaelGrupp/evo/raw/master/doc/assets/projection_demo_projected.png" height="300" />
 </p>
 
-***Note***: Projection is done before any potential [geometric alignment](https://github.com/MichaelGrupp/evo/wiki/evo_traj#geometric-alignment).
+***Note***: Projection is done after any potential [geometric alignment](https://github.com/MichaelGrupp/evo/wiki/evo_traj#geometric-alignment).
 
 ### Downsampling and Filtering
 
