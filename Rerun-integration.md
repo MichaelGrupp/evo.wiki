@@ -7,7 +7,7 @@ You need to install the `rerun-sdk` in the Python environment where you have ins
 pip install rerun-sdk
 ```
 
-Then you can use it by simply passing `--rerun` to your command or via the `evo.tools.rerun_bridge` module in custom code.
+Then you can use it by simply passing `--rerun` to your command or by using the `evo.tools.rerun_bridge` module in custom code ([example](https://github.com/MichaelGrupp/evo/blob/master/contrib/rerun_example/rerun_example.py)).
 
 https://github.com/user-attachments/assets/6d333d06-45c0-4dc9-97ac-6b10145c1b20
 
