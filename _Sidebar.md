@@ -6,4 +6,5 @@
 
 ## Customization
 * [Plotting](https://github.com/MichaelGrupp/evo/wiki/Plotting)
+* [Rerun integration](https://github.com/MichaelGrupp/evo/wiki/Rerun-integration)
 * [Configuration](https://github.com/MichaelGrupp/evo/wiki/Configuration)
