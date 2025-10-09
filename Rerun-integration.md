@@ -7,7 +7,9 @@ You need to install the `rerun-sdk` in the Python environment where you have ins
 pip install rerun-sdk
 ```
 
-Then you can use it by simply passing `--rerun` to your command or by using the `evo.tools.rerun_bridge` module in custom code ([example](https://github.com/MichaelGrupp/evo/blob/master/contrib/rerun_example/rerun_example.py)).
+Then you can use it by simply passing `--rerun` to your command or by using the [`evo.tools.rerun_bridge`](https://github.com/MichaelGrupp/evo/blob/master/evo/tools/rerun_bridge.py) module in custom code ([dummy example](https://github.com/MichaelGrupp/evo/blob/master/contrib/rerun_example/rerun_example.py)).
+
+Here's an example of an absolute pose error evaluation with `evo_ape` using the EuRoC dataset trajectories from the `test/data` directory of this repository:
 
 https://github.com/user-attachments/assets/b780766a-2fcd-4b87-9a53-062f903f5cd1
 
