@@ -30,7 +30,7 @@ You can use Umeyama alignment as a pre-processing step:
 * `--align --correct_scale` or `-as` = Sim(3) Umeyama alignment (rotation, translation, scale)
 * `--correct_scale` or `-s` = scale alignment
 
-Scale or Sim(3) alignment is usually required for monocular SLAM, where you usually have random scale. SE(3) alignment is useful for the absolute pose error (`evo_ape`) if you want to measure the shape similarity of trajectories as best as possible. The [alignment_demo.py](https://github.com/MichaelGrupp/evo/blob/master/doc/alignment_demo.py) script shows the different types of alignment with an example trajectory (as shown in the [`evo_traj` documentation](https://github.com/MichaelGrupp/evo/wiki/evo_traj#geometric-alignment)).
+Scale or Sim(3) alignment is usually required for monocular SLAM, where you usually have random scale. SE(3) alignment is useful for the absolute pose error (`evo_ape`) if you want to measure the shape similarity of trajectories as best as possible. The [alignment_demo.py](https://github.com/MichaelGrupp/evo/blob/master/examples/alignment_demo.py) script shows the different types of alignment with an example trajectory (as shown in the [`evo_traj` documentation](https://github.com/MichaelGrupp/evo/wiki/evo_traj#geometric-alignment)).
 
 **New since v1.5.0:** 
 A simple origin alignment that can be useful for drift/loop closure evaluation is available with `--align_origin`. This is not based on the Umeyama algorithm.
