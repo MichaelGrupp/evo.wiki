@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/b780766a-2fcd-4b87-9a53-062f903f5cd1
 
 > ℹ️ Transform axis markers share the same setting for the default axis length with the normal plots ([see here](https://github.com/MichaelGrupp/evo/wiki/Plotting#coordinate-axis-markers)). You can adapt the length also independently in the Rerun viewer by changing the `axis_length` for the transform entities in the selection panel.
 
-> ⚠️ rerun integration is still experimental and only supported in `evo_ape` and `evo_rpe` at the moment. You will need at least evo v1.32.0.
+> ⚠️ rerun integration is still somewhat experimental. You will need at least evo v1.35.0 for good support.
 
 > See also the [related issue](https://github.com/MichaelGrupp/evo/issues/738).
 
