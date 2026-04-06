@@ -1,6 +1,6 @@
 You can visualize also with [Rerun](https://rerun.io/) as an alternative or addition to normal plotting.
 
-This can be for example useful to replay trajectories to visualize in more detail what is happening over time in an evaluation.
+This can be for example useful to replay trajectories to visualize in more detail what is happening over time in an evaluation, plus the 3D visualization performance is 1000x times better in Rerun compared to Matplotlib.
 
 You need to install the `rerun-sdk` in the Python environment where you have installed evo:
 ```sh
