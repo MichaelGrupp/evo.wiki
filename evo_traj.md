@@ -18,18 +18,15 @@ evo_traj tum traj_1.txt traj_2.txt traj_3.txt
 
 In case of a ROS bagfile, you give the file path followed by the names of the topics you want to use:
 ```
-evo_traj bag data.bag /groundtruth /odom /tf:map.base_link
-```
-or, with a ROS2 bag:
-```
 evo_traj bag2 data /groundtruth /odom /tf:map.base_link
 ```
+_(more info also [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag--bag2---ros-bagfile))_
 
-You can also use the `--all_topics` option to load all trajectories inside the bagfile. TF topics can be used with a special syntax described [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag---ros-bagfile)
+You can also use the `--all_topics` option to load all trajectories inside the bagfile. TF topics can be used with a special syntax described [here](https://github.com/MichaelGrupp/evo/wiki/Formats#tf-topics).
 
 A reference trajectory can be marked with `--ref`:
 ```
-evo_traj bag data.bag /odom /tf:map.base_link --ref /groundtruth
+evo_traj bag2 data.mcap /odom /tf:map.base_link --ref /groundtruth
 ```
 You *have* to give the `--ref` argument if you want to use the alignment features with `evo_traj` (`-a / --align`, `-s / --correct_scale` or `--n_to_align`).
 
