@@ -1,5 +1,37 @@
-`evo_config` is a small tool that can be used to change the global settings or to generate custom configuration files.
+`evo_config` allows to change the global settings, or to generate custom configuration files.
 
+## Global settings
+
+You can show, change or reset the global settings of evo from the command line using `evo_config`.
+
+#### `evo_config show`
+
+This will print the current settings and show some short explanations of the parameters (unless `--brief` is specified).
+
+* You can also show only a subset of the parameters: `evo_config show plot_mode_default map_tile_provider`
+* To see which parameters are changed from the defaults, use: `evo_config show --diff`
+
+#### `evo_config set`
+
+* Set a string value: `evo_config set plot_mode_default xy`
+* Set a list value: `evo_config set plot_statistics mean std max`
+* Boolean values
+  * Set: `evo_config set plot_show_legend false`
+  * Toggle: `evo_config set ros_map_enable_masking`
+
+Or all at once:
+```
+evo_config set plot_mode_default xy plot_statistics mean std max plot_show_legend false ros_map_enable_masking
+```
+
+#### `evo_config reset`
+
+* `evo_config reset`: resets all settings to the default values.
+* `evo_config reset plot_figsize tf_cache_debug`: resets only the listed parameters.
+
+---
+
+Note: like the rest of evo's CLI, `evo_config` also supports [tab completion](https://github.com/MichaelGrupp/evo#tab-completion).
 
 ## Custom configuration files
 
@@ -35,62 +67,10 @@ evo_rpe groundtruth.txt estimate2.txt -c rpe_config.json
 ***Note:***
 * for technical reasons, you need to use `evo_config generate` with the "long" options if available - e.g.: `--plot` instead of `-p`
 * parameters from a configuration file have priority (you can't override them by an equivalent command line option)
+* you can also add overrides for global settings to a configuration file
 
----
 
-## Global settings
 
-You can show, change or reset the global settings of evo that are stored in the package's `settings.json` file.
-
----
-
-### `evo_config show`
-
-This will print the contents of the `settings.json` file and show some short explanations of the parameters (unless `--brief` is specified).
-
----
-
-### `evo_config set`
-
-Use this to set single or multiple parameters. Unless -c / --config is specified, the package settings will be used.
-
-***Dummy example:***
-
-If your configuration looks like this:
-
-```json
-{
-    "logfile_enabled": false,
-    "plot_export_format": "pdf",
-    "plot_figsize": [
-        8,
-        8
-    ]
-}
-```
-running:
-```
-evo_config set plot_export_format png logfile_enabled true plot_figsize 10 9
-```
-will set it to:
-```json
-{
-    "logfile_enabled": true,
-    "plot_export_format": "png",
-    "plot_figsize": [
-        10,
-        9
-    ]
-}
-```
-
-Boolean parameters can also be toggled by leaving "true" or "false" out.
-
----
-
-### `evo_config reset`
-
-This will reset the package settings to the default values.
 
 
 
