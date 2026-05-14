@@ -6,46 +6,44 @@ Executables that load trajectories support different formats. You can specify th
 
 ---
 
-### `bag` & `bag2` - ROS1/ROS2 bagfile
+### `bag` & `bag2` - ROS bagfile
 
-Currently, bagfiles with topics that contain `geometry_msgs/PoseStamped`, `geometry_msgs/TransformStamped`, `geometry_msgs/PoseWithCovarianceStamped`, `geometry_msgs/PointStamped` and `nav_msgs/Odometry` messages are supported. evo only reads the trajectory, thus covariance or twist aren't used.
+evo supports ROS 2 bags with MCAP or SQLite3 storage, as well as the legacy ROS 1 `.bag` files.
 
-Example usage for ROS 1 bags:
+Bagfiles with topics that contain `geometry_msgs/PoseStamped`, `geometry_msgs/TransformStamped`, `geometry_msgs/PoseWithCovarianceStamped`, `geometry_msgs/PointStamped` or `nav_msgs/Odometry` messages are supported. evo only reads the trajectory, thus covariance or twist fields aren't used.
+
+Example usage for ROS 2 bags:
+```
+evo_traj bag2 my_data /odom /pose
+```
+You can either point at the bag directory or the `.mcap`/`.db3` file directly.
+
+<details>
+<summary>ROS 1 bags</summary>
 
 ```
 evo_traj bag my_data.bag /odom /pose
 ```
 
-Example usage for ROS 2 bags:
+</details>
 
-```
-evo_traj bag2 my_data /odom /pose
-```
+#### TF topics
 
-**New since v1.9:** TF topics are now also supported. You can load the trajectory of a TF transform in the command line apps with specifier `<topic>:<parent_frame>.<child_frame>`.
+`tf2_msgs/TFMessage` topics are also supported. Compared to simple topics, these are loaded by first caching the transforms and then performing TF lookups for desired frames. You can load the trajectory of a TF transform in the command line apps using a specifier `<topic>:<parent_frame>.<child_frame>`.
 For example:
 ```
-evo_traj bag my_data.bag /tf:map.base_link /tf:odom.base_link
+evo_traj bag2 my_data.mcap /tf:map.base_link /tf:odom.base_link
 ```
-loads the trajectories of the transform chains "map to base_link" and "odom to base_link" from the topic `/tf`. Note that only tf2 is supported as the old tf is [deprecated](http://wiki.ros.org/tf2/Migration).
+loads the trajectories of the transform chains "map to base_link" and "odom to base_link" from the topic `/tf`.
 
-**Note on ROS dependencies:**
+This includes `/tf_static` by default. If you have a custom static TF topic, you can specify it as: `/tf:map.base_link:/custom_static_tf`
+
+#### Note on ROS dependencies
 * Loading pose-like topics from ROS1 or ROS2 bags with evo works on any platform without the need for a ROS installation.
-* Loading a TF trajectory requires either a ROS 1 or 2 distro, since this uses a TF buffer.
+* Loading a TF trajectory requires ROS, since this uses a `tf2_py` TF buffer.
 * The TF loading feature is cross-compatible without the need to convert bagfiles between ROS versions:
   * `evo_traj bag my_data.bag /tf:map.base_link` works with ROS 1 & 2
   * `evo_traj bag2 my_data /tf:map.base_link` also works with ROS 1 & 2
-
-More infos:
-* http://wiki.ros.org/Bags
-* https://docs.ros.org/en/galactic/Tutorials/Ros2bag/Recording-And-Playing-Back-Data.html
-* http://docs.ros.org/api/geometry_msgs/html/msg/PoseStamped.html
-* http://docs.ros.org/api/geometry_msgs/html/msg/PointStamped.html
-* http://docs.ros.org/api/geometry_msgs/html/msg/PoseWithCovarianceStamped.html
-* http://docs.ros.org/api/geometry_msgs/html/msg/TransformStamped.html
-* http://docs.ros.org/api/nav_msgs/html/msg/Odometry.html
-
-or run: `rosmsg show geometry_msgs/PoseStamped` (ROS2: `ros2 interface show`).
 
 ---
 
@@ -131,8 +129,6 @@ evo_traj tum traj_1.txt traj_2.txt traj_3.txt --save_as_bag
 ```
 
 There is no `--save_as_euroc` option because the EuRoC format only makes sense for the ground truth of the EuRoC dataset.
-
-**Note:** Prior to version 1.0.5, there was a bug with the quaternions if TUM files were exported. Make sure your version is at least `v1.0.5` with `evo pkg --version` or upgrade.
 
 ---
 
