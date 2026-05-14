@@ -12,9 +12,9 @@ where `format` indicates one of the supported trajectory formats - see [here](ht
 
 In case of a ROS bagfile, the syntax is slightly different:
 ```
-command bag bagfile-path reference-topic estimated-topic [options] 
+command bag2 bagfile-path reference-topic estimated-topic [options] 
 ```
-TF topics are also supported, see [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag---ros-bagfile).
+TF topics are also supported. For all details see [here](https://github.com/MichaelGrupp/evo/wiki/Formats#bag--bag2---ros-bagfile).
 
 For more details on the command line interfaces, use the `--help` flag - e.g. `evo_rpe euroc --help`. 
 
